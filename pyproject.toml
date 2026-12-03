@@ -19,7 +19,7 @@ finetune = ["huggingface_hub>=0.24", "pyarrow>=14", "soundfile>=0.12", "soxr>=0.
 # Service WebSocket du direct (`aqr live-serve`, ADR-0011 étape 3) : Python pur, Windows et Linux.
 # Le moteur réel y ajoute l'extra `muno`.
 live = ["websockets>=14,<16"]
-segmenter = ["recitations-segmenter==1.0.0", "silero-vad==6.2.3"]  # installer avec --no-deps après [asr]
+segmenter = ["recitations-segmenter==1.0.0", "silero-vad==6.3"]  # installer avec --no-deps après [asr]
 # `numpy` : requis par les tests des adapters (le code testé l'importe paresseusement) et par
 # tests/support/real.py ; absent, 28 tests échouent sur une installation propre. `soundfile` et
 # `huggingface_hub` ne sont PAS ajoutés : aucun test ni module testé ne les importe (mypy les traite
